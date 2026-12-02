@@ -6,7 +6,7 @@
     "sha256": "bea61292847fd45f0a8d57422462638149629a60e355364ecad474ecbdc207ce"
   },
   "state": {
-    "last_revision": 19,
+    "last_revision": 31,
     "edits_file": "201408081502453922.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
@@ -19,31 +19,36 @@
       "budget_ocr": "37ae8e55992e7055 1e9ed630ae9cc034 1",
       "gcv_page": "- - 0",
       "words": "f3bea1ea3adf3518 c570bb65669fa298 1",
-      "text_check": "0a5b870c7f923172 63cd34695dd53520 1",
-      "shapes": "- - 1",
-      "lines": "bc8ddeecac1659ea b51f47f14cd02bbf 1",
-      "layout": "529bc5290ba2876a 27b5af75004c717b 1",
-      "tables": "1bc63d8a971dfbe1 ca2f7aac1361e178 1",
-      "table_check": "5643c1be87ca22ea ef360bfb20f41716 1",
-      "split": "e660018318c85c03 22ef0fe7d2a5271a 1",
-      "roles": "3bffd4900c2e24a3 67e48a72b709b943 1",
-      "lists": "d2863d06544fed9f e53fdf37042a611e 1",
-      "role_check": "ed7eddfe07a73053 8a43337760fe8ede 1",
-      "block_check": "e07f6b1eeb9d1ba1 f16e00b122693b98 1",
-      "values": "a985dbf1c32d3e62 b9eca332e3bcfb4b 1",
-      "issues_report": "- - 1",
-      "repeats_report": "- - 1",
-      "tables_report": "- - 1"
+      "text_check": "8a5bb25553554319 62f3b240dd8cca32 1",
+      "shapes": "263f50ea9958440e 750f0b320dd961d2 1",
+      "lines": "fa50fd55629a1efb 8421e22293d9d421 1",
+      "layout": "84df048d407969aa d5aa86065ce08d8e 1",
+      "tables": "2ad314afc356214c 837d8deaa4a5dabe 1",
+      "table_check": "09154fa0a4e4efeb c63c5ecb8eb41af6 1",
+      "split": "a89814e4eab0c186 33b4081c65139b57 1",
+      "roles": "2e22dba9d2f7b1d6 24bd722cb7dd8e16 1",
+      "lists": "170c2ebfe4fabc22 7d27955a350293d2 1",
+      "role_check": "41dfc585dc4612c2 cbbecbff5c99a450 1",
+      "block_check": "762a934f783505a8 28eaf97ed1b20f93 1",
+      "values": "7b034b6679500377 b3cbef85ccaebcd1 1",
+      "issues_report": "99a4fd8ea2acc720 - 1",
+      "repeats_report": "0967b4e0e9c78d40 - 1",
+      "tables_report": "4e2fdae7e7cd196f - 1"
     }
   },
   "status": "done",
   "issues": {
-    "total": 2,
+    "total": 9,
     "by_code": {
       "core:date_order": {
         "severity": "warning",
         "count": 1,
         "step": "role_check"
+      },
+      "core:table_column_empty": {
+        "severity": "info",
+        "count": 7,
+        "step": "table_check"
       },
       "core:table_review": {
         "severity": "info",
@@ -66,22 +71,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "73a5da94cb815e43"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -91,7 +96,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "e4bf1c149e3c1508"
+      "config_hash": "72bc422c5ff10ebf"
     },
     "lists": {
       "task": "list_finder",
@@ -132,15 +137,21 @@
       "task": "pick",
       "version": "1",
       "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/201408081502453922.pdf.govdoc.json.zst",
-    "sha256": "5f05a26313d3a4ed51c4db22748842cbe7c45a1a2beddaa7b5cccff6bf7e70da",
-    "size": 22465,
-    "revision": 19
+    "sha256": "4dc1747b1c11ff1318bc496930d73b953959d05a28b616a0554616e2bdb69e9a",
+    "size": 26399,
+    "revision": 31
   },
   "pages": 3,
   "image_pages": 0,
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "fingerprint": "7384373cb9e6a40c"
 }
